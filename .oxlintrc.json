@@ -9,7 +9,6 @@
     },
     "ignorePatterns": [
         "**/dist/**",
-        "**/jest.config.js",
         "**/tsconfig*.json",
         "**/__mocks__/**",
         "**/*.mock.ts"

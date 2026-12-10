@@ -27,8 +27,8 @@
     "lint": "oxlint . && oxfmt --check",
     "prepublishOnly": "pnpm run build",
     "check-types": "tsc --noEmit",
-    "test": "jest",
-    "test-ci": "jest --ci",
+    "test": "vitest run",
+    "test-ci": "vitest run",
     "pretty": "oxfmt ."
   },
   "files": [
@@ -52,10 +52,9 @@
   },
   "homepage": "https://github.com/webdocgroup/pipeline#readme",
   "devDependencies": {
-    "@types/jest": "^30.0.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "ts-jest": "^29.4.1",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.2",
+    "vitest": "^5.1.2"
   }
 }
