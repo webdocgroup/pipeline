@@ -1,10 +1,6 @@
 {
     "$schema": "./node_modules/oxlint/configuration_schema.json",
     "plugins": ["typescript"],
-    "jsPlugins": [
-        "eslint-plugin-simple-import-sort",
-        "@stylistic/eslint-plugin"
-    ],
     "categories": {
         "correctness": "off"
     },
@@ -14,7 +10,6 @@
     "ignorePatterns": [
         "**/dist/**",
         "**/jest.config.js",
-        "**/eslint.config.*",
         "**/tsconfig*.json",
         "**/__mocks__/**",
         "**/*.mock.ts"
@@ -91,22 +86,6 @@
         ],
         "no-lonely-if": "error",
         "prefer-const": "error",
-        "simple-import-sort/imports": "error",
-        "simple-import-sort/exports": "error",
-        "@stylistic/semi": "error",
-        "@stylistic/indent": ["error", 4],
-        "@stylistic/no-extra-semi": "error",
-        "@stylistic/spaced-comment": ["error", "always"],
-        "@stylistic/arrow-spacing": [
-            "error",
-            {
-                "before": true,
-                "after": true
-            }
-        ],
-        "@stylistic/eol-last": ["error", "always"],
-        "@stylistic/keyword-spacing": "error",
-        "@stylistic/no-trailing-spaces": "error",
         "typescript/ban-ts-comment": "error",
         "typescript/no-duplicate-enum-values": "error",
         "typescript/no-empty-object-type": "error",
@@ -152,10 +131,8 @@
         {
             "files": ["*.ts"],
             "rules": {
-                "no-shadow": ["error"],
-                "simple-import-sort/imports": ["error"]
-            },
-            "jsPlugins": ["eslint-plugin-simple-import-sort"]
+                "no-shadow": ["error"]
+            }
         }
     ]
 }

@@ -10,6 +10,7 @@
     "tabWidth": 4,
     "semi": true,
     "printWidth": 80,
+    "sortImports": {},
     "sortPackageJson": false,
     "ignorePatterns": ["dist/", "package.json", "package-lock.json"]
 }
